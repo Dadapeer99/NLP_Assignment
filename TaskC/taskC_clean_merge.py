@@ -13,7 +13,7 @@ def clean_text(text):
     return re.sub(r'\s+', ' ', text).strip()
 
 # Load Task A and Task B outputs
-web_df = pd.read_csv("scraped_quotes.csv")
+web_df = pd.read_csv("scraped_books.csv")
 api_df = pd.read_csv("tweets.csv")
 
 # Standardize column
